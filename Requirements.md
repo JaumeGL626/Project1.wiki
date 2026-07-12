@@ -16,8 +16,6 @@ Com a usuari registrat...
 - Vull modificar el meu perfil.
 - Vull penjar una fotografia de perfil.
 - Vull publicar històries al meu perfil.
-- Vull seguir altres usuaris.
-- Vull deixar de seguir un usuari.
 
 Anuncis:
 
