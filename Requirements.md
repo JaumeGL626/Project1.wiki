@@ -1,7 +1,6 @@
 
 Com a usuari no registrat...
 - Vull iniciar sessió.
-- Vull recuperar la meva contrasenya.
 
 
 Com a usuari registrat...
@@ -15,7 +14,6 @@ Com a usuari registrat...
 - Vull consultar el meu perfil.
 - Vull modificar el meu perfil.
 - Vull penjar una fotografia de perfil.
-- Vull publicar històries al meu perfil.
 
 Anuncis:
 
@@ -57,6 +55,7 @@ Com a usuari registrat...
 - Vull nomenar administradors del grup ( no de la priopia App, seria com WhatsApp).
 - Vull abandonar un grup.
 - Vull eliminar un grup (si en sóc l'administrador).
+- Vull publicar histories de Grup
 
 
 Calendari i recordatoris:
