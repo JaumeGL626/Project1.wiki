@@ -19,9 +19,8 @@ Anuncis:
 
 Com a usuari no registrat...
 - Vull veure els anuncis.
-- Vull consultar els detalls d'un anunci.
 Com a usuari registrat...
-- Vull publicar anuncis (si tinc permisos).
+- Vull publicar anuncis
 - Vull penjar diverses imatges en un anunci.
 - Vull editar els meus anuncis.
 - Vull eliminar els meus anuncis.
