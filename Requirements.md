@@ -89,3 +89,5 @@ Com a Usuari administrador...
 - Vull desbloquejar usuaris.
 - Vull eliminar fòrums que incompleixin les normes.
 - Vull eliminar grups que incompleixin les normes.
+
+<img width="1124" height="832" alt="image" src="https://github.com/user-attachments/assets/92e5523f-1d4c-4dc5-a1ab-80ff1c457301" />
